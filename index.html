@@ -283,7 +283,8 @@ button.bit{cursor:pointer}
 /* lab */
 .lab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:18px}
 @media (max-width:960px){.lab{grid-template-columns:minmax(0,1fr)}}
-.qlist{display:grid;gap:8px;max-height:330px;overflow-y:auto;padding-right:4px}
+.qlist{display:grid;gap:8px;max-height:330px;overflow-y:auto;padding-right:4px;grid-auto-rows:max-content;align-content:start}
+.qlist .qbtn{min-height:max-content;flex-shrink:0}
 .qbtn[hidden]{display:none}
 .qbtn{display:flex;gap:10px;align-items:center;text-align:left;border:1px solid var(--line);background:var(--inset);color:var(--fg);border-radius:12px;padding:10px 14px;font:600 13.5px var(--display);cursor:pointer}
 .qbtn small{display:block;font:500 11.5px var(--mono);color:var(--dim)}
